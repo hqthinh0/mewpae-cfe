@@ -1,0 +1,90 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --text-color: #171717;
+  --header-height: 106px; /* Header height: 36px (top bar) + 70px (main nav) */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --text-color: #ededed;
+  }
+}
+
+body {
+  background: #f7fbff;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Default color for Mantine Title and Text components */
+.mantine-Title-root {
+  color: #212529;
+}
+
+.mantine-Text-root {
+  color: #212529;
+}
+
+.mantine-TextInput-label {
+  color: #212529;
+}
+
+.mantine-Textarea-label {
+  color: #212529;
+}
+
+/* Floating Contact Widget Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.floating-contact-icon {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.floating-contact-icon:hover {
+  animation: bounce 0.6s ease-in-out;
+  transform: translateY(-5px) scale(1.1);
+}
+
+.floating-contact-icon:active {
+  transform: translateY(-2px) scale(0.95);
+}
+
+.floating-contact-phone-button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.floating-contact-phone-button:hover {
+  transform: translateX(5px) scale(1.05);
+  box-shadow: 0 4px 16px rgba(233, 30, 99, 0.4) !important;
+}

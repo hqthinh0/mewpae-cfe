@@ -1,0 +1,9 @@
+.image {
+  cursor: zoom-in;
+  &:hover {
+    filter: brightness(1.05);
+  }
+  & img {
+    border-radius: var(--mantine-radius-sm);
+  }
+}

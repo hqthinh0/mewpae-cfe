@@ -1,0 +1,44 @@
+{
+  "i18n-ally.localesPaths": [
+    "i18n",
+    "messages"
+],
+"i18n-ally.sourceLanguage": "vi",
+  // Bật tự động format khi save
+  "editor.formatOnSave": true,
+  
+  // Đặt Prettier làm formatter mặc định
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  
+  // Cấu hình format cho từng loại file
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}
+
+ 

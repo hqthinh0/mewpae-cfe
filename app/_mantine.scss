@@ -1,0 +1,74 @@
+@use 'sass:math';
+
+// Define variables for your breakpoints,
+// values must be the same as in your theme
+$mantine-breakpoint-xs: '36em';
+$mantine-breakpoint-sm: '48em';
+$mantine-breakpoint-md: '62em';
+$mantine-breakpoint-lg: '75em';
+$mantine-breakpoint-xl: '88em';
+
+// custom breakpoints
+$mantine-breakpoint-376: '376px';
+$mantine-breakpoint-426: '426px';
+$mantine-breakpoint-420: '420px';
+$mantine-breakpoint-615: '615px';
+$mantine-breakpoint-640: '640px';
+$mantine-breakpoint-1024: '1024px';
+$mantine-breakpoint-1280: '1280px';
+$mantine-breakpoint-1439: '1439px';
+
+@function rem($value) {
+  @return #{math.div(math.div($value, $value * 0 + 1), 18)}rem;
+}
+
+// @mixin light {
+//   [data-mantine-color-scheme='light'] & {
+//     @content;
+//   }
+// }
+
+// @mixin dark {
+//   [data-mantine-color-scheme='dark'] & {
+//     @content;
+//   }
+// }
+
+@mixin hover {
+  @media (hover: hover) {
+    &:hover {
+      @content;
+    }
+  }
+
+  @media (hover: none) {
+    &:active {
+      @content;
+    }
+  }
+}
+
+@mixin smaller-than($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin larger-than($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}
+
+// Add direction mixins if you need rtl support
+@mixin rtl {
+  [dir='rtl'] & {
+    @content;
+  }
+}
+
+@mixin ltr {
+  [dir='ltr'] & {
+    @content;
+  }
+}

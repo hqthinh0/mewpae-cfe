@@ -1,0 +1,10 @@
+.control[data-inactive] {
+  opacity: 0;
+  cursor: default;
+}
+
+.indicator[data-active] {
+  width: 40px;
+  background-color: white;
+}
+

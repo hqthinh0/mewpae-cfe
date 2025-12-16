@@ -1,0 +1,503 @@
+{
+  "about": {
+    "content": "We are a leading travel company with years of experience in organizing high-quality tours.",
+    "description": "Mewpae - Your trusted travel partner",
+    "title": "About Us"
+  },
+  "contact": {
+    "connectForme": "Connect With Us",
+    "description": "Get in touch with us",
+    "form": {
+      "Selectservices": "Select service",
+      "email": "Email",
+      "fullName": "Full name",
+      "message": "Message",
+      "name": "Name",
+      "phone": "Phone",
+      "placeholderEmail": "Enter email address",
+      "placeholderMessage": "Please let us know your request details...",
+      "placeholderPhone": "Enter phone number",
+      "placeholderfullName": "Enter your full name",
+      "services": "Caring service",
+      "submit": "Submit"
+    },
+    "info": {
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "infomation": "Contact Information",
+    "pleaseInputInformation": "Please fill in the information below, staff will contact you in a few minutes.",
+    "requestForConsultation": "Submit a consultation request",
+    "title": "Contact",
+    "titleInfomation": "Please visit the office or contact via online channels for the fastest advice."
+  },
+  "footer": {
+    "company": {
+      "aboutUs": "About us",
+      "blog": "Blog",
+      "career": "Career",
+      "contact": "Contact",
+      "partner": "Partner",
+      "title": "Company"
+    },
+    "connect": {
+      "title": "Connect"
+    },
+    "copyright": "Mewpae. All right reserved.",
+    "description": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form.",
+    "help": {
+      "customerCare": "Customer care",
+      "faqs": "FAQs",
+      "privacyPolicy": "Privacy policy",
+      "safetyTrip": "Safety trip",
+      "termsOfUse": "Terms of use",
+      "title": "Need help?"
+    },
+    "services": {
+      "carService": "Car service",
+      "simCard": "Sim and card",
+      "title": "Services",
+      "tourBooking": "Tour booking",
+      "travelGuide": "Travel guide",
+      "visaOnline": "Visa online"
+    }
+  },
+  "home": {
+    "aboutUs": {
+      "description": "MEWPAE is proud to be a pioneer in the tourism and travel industry. We not only provide services, but create memorable experiences connecting people with nature and culture.",
+      "mainHeading": "MEWPAE\nCreating Journeys",
+      "objective": {
+        "description": "Minimize 95% of risks through programmatic methods. Closely linked with traditional auditing sponsorship",
+        "title": "Objective"
+      },
+      "orientation": {
+        "description": "Develop systems, enhance service quality to be able to compete in the entire territorial market",
+        "title": "Orientation"
+      },
+      "sectionTitle": "ABOUT US"
+    },
+    "banner": {
+      "slide1": {
+        "cta": "Book Your Trip",
+        "description": "Experience unforgettable journeys with breathtaking landscapes and rich cultural heritage",
+        "subtitle": "DISCOVER VIETNAM",
+        "title": "Explore The Beauty of Southeast Asia"
+      },
+      "slide2": {
+        "cta": "Explore Tours",
+        "description": "Professional service, best prices, and memorable experiences for every traveler",
+        "subtitle": "TRAVEL WITH US",
+        "title": "Your Dream Vacation Awaits"
+      },
+      "slide3": {
+        "cta": "Apply Now",
+        "description": "Get your visa approved quickly with our expert support and guidance",
+        "subtitle": "VISA SERVICES",
+        "title": "Fast & Easy Visa Processing"
+      }
+    },
+    "tourSections": {
+      "featuredTours": "Featured Tours",
+      "northernTours": "Northern Tours",
+      "centralTours": "Central Tours",
+      "southernTours": "Southern Tours"
+    },
+    "features": {
+      "coralReefs": {
+        "description": "Tincidunt sollicitudin leo porta commodo nec tortor adipiscing felis vulputate.",
+        "title": "Breathtaking coral reefs"
+      },
+      "hiddenBeaches": {
+        "description": "Tincidunt sollicitudin leo porta commodo nec tortor adipiscing felis vulputate.",
+        "title": "Hidden beaches"
+      },
+      "localCuisine": {
+        "description": "Tincidunt sollicitudin leo porta commodo nec tortor adipiscing felis vulputate.",
+        "title": "Fresh local cuisine"
+      },
+      "naturalBeauty": {
+        "description": "Tincidunt sollicitudin leo porta commodo nec tortor adipiscing felis vulputate.",
+        "title": "Untouched natural beauty"
+      }
+    },
+    "visionCommitment": {
+      "commitments": {
+        "creative": {
+          "description": "Constantly innovating and creating, every vacation with MEWPAE is a unique experience",
+          "title": "Creative & Different"
+        },
+        "modern": {
+          "description": "Applied services, every solution for customer problems. Modern and trustworthy in operation",
+          "title": "Modern & Reliable"
+        },
+        "safety": {
+          "description": "Every product is operated and built on the foundation of customer satisfaction as our goal",
+          "title": "Safety & Satisfaction"
+        },
+        "transparent": {
+          "description": "Transparency in every fee. Dedication in service. Professional companionship throughout",
+          "title": "Transparent & Dedicated"
+        }
+      },
+      "description": "MEWPAE is committed to delivering sustainable values and the best experiences for customers with the highest responsibility.",
+      "mainHeading": "VISION & COMMITMENT",
+      "sectionTitle": "WHY CHOOSE US"
+    }
+  },
+  "header": {
+    "thankYou": "Thank you for trusting Mewpae!",
+    "search": "Search",
+    "viewDetails": "View Details",
+    "languages": {
+      "vi": "Vietnamese",
+      "en": "English",
+      "zh-CN": "Chinese (Simplified)",
+      "zh-TW": "Chinese (Traditional)"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "countries": "Countries",
+      "services": "Services",
+      "handbook": "Handbook",
+      "video": "Video",
+      "contact": "Contact",
+      "tours": "Tours",
+      "visa": "Visa",
+      "flights": "Flights",
+      "booking": "Book Tour",
+      "language": "Language",
+      "followUs": "Follow Us"
+    },
+    "countries": {
+      "vietnam": "Vietnam",
+      "thailand": "Thailand",
+      "singapore": "Singapore",
+      "malaysia": "Malaysia"
+    },
+    "services": {
+      "tours": "Tours",
+      "flights": "Flights",
+      "hotels": "Hotels",
+      "visa": "Visa"
+    },
+    "handbook": {
+      "travelExperience": "Travel Experience",
+      "food": "Food",
+      "culture": "Culture"
+    },
+    "video": {
+      "travelVideos": "Travel Videos",
+      "guides": "Guides"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Mewpae - Your trusted travel partner",
+    "content": "We are a leading travel company with years of experience in organizing high-quality tours.",
+    "whoWeAre": {
+      "title": "WHO ARE WE?",
+      "description": {
+        "part1": "MEWPAE Travel Company was established on",
+        "part2": "May 15, 2015",
+        "part3": ", with its headquarters located in the center of Hanoi. We carry the mission of connecting people with new lands and cultures through high-quality travel services. With a sustainable development orientation, MEWPAE continuously innovates to become a leading travel unit, bringing absolute satisfaction to every customer."
+      }
+    },
+    "features": {
+      "dedicatedService": {
+        "title": "Dedicated Service",
+        "description": "A team of enthusiastic and deeply knowledgeable travel consultants.",
+        "imageAlt": "Friendly travel agent smiling and helping a client"
+      },
+      "globalConnection": {
+        "title": "Global Connection",
+        "description": "A wide network of partners both domestically and internationally, ensuring seamless experiences.",
+        "imageAlt": "Abstract global map with connecting flight paths"
+      }
+    },
+    "services": {
+      "title": "OUR SERVICES",
+      "description": "MEWPAE's comprehensive travel service ecosystem.",
+      "items": {
+        "visa": {
+          "title": "Visa Services",
+          "description": "Support for visa consultation and processing quickly and professionally, with guaranteed approval for demanding markets such as Europe, America, and Australia."
+        },
+        "hotel": {
+          "title": "Hotels",
+          "description": "Global booking system with thousands of options from budget to luxury, committed to the best market prices."
+        },
+        "car": {
+          "title": "Tour Vehicles",
+          "description": "Modern tour vehicle rental from 4-45 seats, serving airport transfers, sightseeing, and business trips with professional drivers."
+        },
+        "flight": {
+          "title": "Flight Tickets",
+          "description": "Tier 1 airline agent for domestic and international airlines, supporting cheap ticket hunting and 24/7 issue handling."
+        },
+        "tour": {
+          "title": "Inbound Tours",
+          "description": "Discover the beauty of Vietnam through Central, Northern, Southern tours and custom-designed tours upon request."
+        }
+      }
+    },
+    "visionCommitment": {
+      "title": "VISION & COMMITMENT",
+      "description": "Core values that make the MEWPAE brand.",
+      "items": {
+        "vision": {
+          "title": "Goals & Vision",
+          "description": "To become one of the leading travel brands, the number 1 choice of customers for quality and reliability."
+        },
+        "commitment": {
+          "title": "Customer Commitment",
+          "description": "We commit to providing standard services, transparent information, and always ready to support customers anytime, anywhere."
+        },
+        "motto": {
+          "title": "Motto",
+          "description": "\"Accompanying experiences – Elevating your journey\". Every trip is a priceless memory that we cherish."
+        }
+      }
+    },
+    "team": {
+      "title": "Meet the Team",
+      "description": "The passionate people behind MEWPAE's success.",
+      "members": {
+        "ceo": {
+          "name": "Nguyen Van A",
+          "position": "CEO & Founder",
+          "imageAlt": "Portrait of CEO Nguyen Van A in business suit"
+        },
+        "operations": {
+          "name": "Tran Thi B",
+          "position": "Operations Director",
+          "imageAlt": "Portrait of Operations Director Tran Thi B"
+        },
+        "product": {
+          "name": "Le Van C",
+          "position": "Product Manager",
+          "imageAlt": "Portrait of Product Manager Le Van C"
+        },
+        "support": {
+          "name": "Pham Thi D",
+          "position": "Customer Support Head",
+          "imageAlt": "Portrait of Customer Support Head Pham Thi D"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready for your next trip?",
+      "description": "Let MEWPAE accompany you to explore new and exciting lands.",
+      "contactButton": "Contact Now",
+      "toursButton": "View Hot Tours"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Get in touch with us",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Submit"
+    },
+    "whyTravel": {
+      "description1": "Lorem ipsum dolor sit amet consectetur. Massa consectetur ut eget eget amet. Nec sed sapien elementum eu volutpat at. Mauris lobortis interdum orci sed et enim pulvinar sit.",
+      "description2": "Nibh phasellus faucibus nulla sodales nibh adipiscing donec cras a. Pellentesque aenean natoque vitae integer nibh pharetra id enim.",
+      "mainHeading": "A hidden paradise of turquoise bays, coral reefs, and tranquil village.",
+      "sectionTitle": "WHY TRAVEL TO VINH HY"
+    }
+  },
+  "services": {
+    "description": "Our travel services",
+    "title": "Services"
+  },
+  "visa": {
+    "cta": {
+      "button": "Apply for visa",
+      "contact": "Contact for consultation",
+      "description": "Contact us today for free consultation on visa services",
+      "title": "Ready to Start Your Journey?"
+    },
+    "destinations": {
+      "japan": "Japan",
+      "korea": "South Korea",
+      "malaysia": "Malaysia",
+      "singapore": "Singapore",
+      "thailand": "Thailand",
+      "title": "Popular Destinations",
+      "vietnam": "Vietnam"
+    },
+    "documents": {
+      "form": "Visa application form fully filled out",
+      "insurance": "Travel insurance (if required)",
+      "itinerary": "Detailed travel itinerary",
+      "passport": "Passport valid for at least 6 months",
+      "photo": "02 photos 4x6 cm (white background, taken within 6 months)",
+      "proof": "Proof of financial capability",
+      "title": "Required Documents"
+    },
+    "hero": {
+      "cta": "Apply Now",
+      "subtitle": "Support for tourist and business visas for over 50 countries worldwide with simple procedures and high approval rates",
+      "title": "Fast & Reliable Visa Services"
+    },
+    "types": {
+      "apply": "Apply now",
+      "business": {
+        "duration": "30-180 days",
+        "features": [
+          "For business trips, conferences",
+          "Can be extended",
+          "Invitation letter support"
+        ],
+        "price": "From $110",
+        "processing": "5-7 days",
+        "title": "Business Visa"
+      },
+      "duration": "Duration",
+      "processing": "Processing time",
+      "title": "Visa Types",
+      "tourist": {
+        "duration": "30-90 days",
+        "features": [
+          "Suitable for tourism, family visits",
+          "Simple procedures",
+          "98% approval rate"
+        ],
+        "price": "From $65",
+        "processing": "3-5 days",
+        "title": "Tourist Visa"
+      },
+      "transit": {
+        "duration": "3-7 days",
+        "features": [
+          "For transit purposes",
+          "Quick procedures",
+          "Reasonable prices"
+        ],
+        "price": "From $35",
+        "processing": "2-3 days",
+        "title": "Transit Visa"
+      }
+    },
+    "whyUs": {
+      "fast": {
+        "description": "Committed to processing documents within 3-5 business days",
+        "title": "Fast Processing"
+      },
+      "secure": {
+        "description": "Information is kept absolutely confidential according to international standards",
+        "title": "Safe & Secure"
+      },
+      "support": {
+        "description": "Professional consulting team always ready to support",
+        "title": "24/7 Support"
+      },
+      "title": "Why Choose Us?"
+    },
+    "pageVisa": {
+      "hero": {
+        "badge": "PROFESSIONAL VISA SERVICE",
+        "title": "Complete, Fast & Reliable Visa Service",
+        "description": "Success rate up to 99%. Support for difficult applications, financial proof. On-time guarantee, comprehensive visa solutions for your trip.",
+        "consultButton": "Free Consultation",
+        "viewPriceButton": "View Pricing"
+      },
+      "whyChooseUs": {
+        "title": "Why Choose Our Visa Services?",
+        "description": "With over 10 years of experience in travel and consular services, we understand the difficulties customers face when applying for visas. We provide the most optimal solutions to save you time and money.",
+        "benefits": {
+          "fastProcess": "Fast application processing within 24 hours",
+          "refund": "100% refund if visa is rejected (subject to conditions)",
+          "homeDelivery": "Document pick-up and delivery at your doorstep"
+        },
+        "learnMore": "Learn more about us"
+      },
+      "features": {
+        "successRate": {
+          "title": "99% Success Rate",
+          "description": "In-depth application processing experience with the highest success rate in the industry"
+        },
+        "support247": {
+          "title": "24/7 Support",
+          "description": "Always ready to answer your questions when you need assistance"
+        },
+        "security": {
+          "title": "Information Security",
+          "description": "Committed to absolute confidentiality of customer information"
+        },
+        "transparent": {
+          "title": "Transparent Pricing",
+          "description": "No hidden fees during the processing"
+        }
+      },
+      "popularVisas": {
+        "title": "Popular Visa Types",
+        "description": "We support visa applications for over 50 countries and territories worldwide",
+        "viewAllCountries": "View all countries",
+        "details": "Details"
+      },
+      "visaCards": {
+        "vietnam": {
+          "title": "Vietnam Visa",
+          "description": "For foreigners, simple, quick review, easy procedures",
+          "badge": "Easy Pass"
+        },
+        "china": {
+          "title": "China Visa",
+          "description": "Support for tourist (L), business (M) visas with simple procedures",
+          "badge": "Popular"
+        },
+        "korea": {
+          "title": "South Korea Visa",
+          "description": "5-year, 10-year visas in various forms, minimal documentation required",
+          "badge": "Hot"
+        },
+        "japan": {
+          "title": "Japan Visa",
+          "description": "Fastest E-visa support, simple procedures without passport submission",
+          "badge": "E-Visa"
+        }
+      }
+    }
+  },
+  "scrollToTop": {
+    "button": "Scroll to top"
+  },
+  "floatingContact": {
+    "title": "Contact Us",
+    "phone": "Phone",
+    "email": "Email",
+    "zalo": "Zalo",
+    "zaloText": "Chat with us"
+  },
+  "tourDetail": {
+    "notFound": {
+      "title": "Tour Not Found",
+      "description": "The tour you are looking for does not exist.",
+      "backHome": "Back to Home"
+    },
+    "sections": {
+      "description": "Description",
+      "highlights": "Highlights",
+      "itinerary": "Itinerary",
+      "gallery": "Gallery",
+      "included": "What's Included",
+      "excluded": "What's Excluded",
+      "relatedTours": "Related Tours"
+    },
+    "itinerary": {
+      "day": "Day"
+    },
+    "booking": {
+      "title": "Book This Tour",
+      "price": "Price",
+      "duration": "Duration",
+      "groupSize": "Group Size",
+      "button": "Book Now"
+    }
+  }
+}

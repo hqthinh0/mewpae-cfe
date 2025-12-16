@@ -1,0 +1,478 @@
+{
+  "home": {
+    "banner": {
+      "slide1": {
+        "subtitle": "KHÁM PHÁ VIỆT NAM",
+        "title": "Khám Phá Vẻ Đẹp Đông Nam Á",
+        "description": "Trải nghiệm những chuyến đi khó quên với cảnh quan tuyệt đẹp và di sản văn hóa phong phú",
+        "cta": "Đặt Tour Ngay"
+      },
+      "slide2": {
+        "subtitle": "DU LỊCH CÙNG CHÚNG TÔI",
+        "title": "Kỳ Nghỉ Trong Mơ Đang Chờ Bạn",
+        "description": "Dịch vụ chuyên nghiệp, giá tốt nhất và trải nghiệm đáng nhớ cho mọi du khách",
+        "cta": "Khám Phá Tour"
+      },
+      "slide3": {
+        "subtitle": "DỊCH VỤ VISA",
+        "title": "Làm Visa Nhanh Chóng & Dễ Dàng",
+        "description": "Visa của bạn được phê duyệt nhanh chóng với sự hỗ trợ và hướng dẫn chuyên nghiệp",
+        "cta": "Đăng Ký Ngay"
+      }
+    },
+    "tourSections": {
+      "featuredTours": "Tour nổi bật",
+      "northernTours": "Tour miền Bắc",
+      "centralTours": "Tour miền Trung",
+      "southernTours": "Tour miền Nam"
+    },
+    "whyTravel": {
+      "sectionTitle": "TẠI SAO ĐẾN VĨNH HY",
+      "mainHeading": "Một thiên đường ẩn giấu với những vịnh nước xanh ngọc, rạn san hô và làng chài yên bình.",
+      "description1": "Vĩnh Hy là một trong những vùng biển đẹp nhất Việt Nam với cảnh quan thiên nhiên hoang sơ, nước biển trong xanh và hệ sinh thái biển phong phú. Đây là điểm đến lý tưởng cho những ai yêu thích khám phá thiên nhiên.",
+      "description2": "Với những bãi biển vắng vẻ, rạn san hô đa dạng và làng chài truyền thống, Vĩnh Hy mang đến trải nghiệm du lịch độc đáo và khác biệt."
+    },
+    "features": {
+      "naturalBeauty": {
+        "title": "Vẻ đẹp thiên nhiên nguyên sơ",
+        "description": "Cảnh quan thiên nhiên hoang sơ, chưa bị tác động nhiều bởi con người."
+      },
+      "coralReefs": {
+        "title": "Rạn san hô tuyệt đẹp",
+        "description": "Hệ sinh thái san hô phong phú với nhiều loài sinh vật biển độc đáo."
+      },
+      "hiddenBeaches": {
+        "title": "Những bãi biển ẩn mình",
+        "description": "Khám phá những bãi biển hoang sơ, vắng vẻ và yên bình."
+      },
+      "localCuisine": {
+        "title": "Ẩm thực địa phương tươi ngon",
+        "description": "Thưởng thức hải sản tươi sống và các món ăn đặc sản vùng biển."
+      }
+    },
+    "aboutUs": {
+      "sectionTitle": "VỀ CHÚNG TÔI",
+      "mainHeading": "MEWPAE\nKiến tạo hành trình",
+      "description": "MEWPAE tự hào là đơn vị tiên phong trong lĩnh vực du lịch và lữ hành. Chúng tôi không chỉ cung cấp dịch vụ, mà còn tạo quà tặng cho mỗi con người với thiên nhiên và văn hóa.",
+      "objective": {
+        "title": "Mục tiêu",
+        "description": "Tối thiểu hóa 95% rủi ro bằng phương thức lập trình. Gắn liền với tài trợ truyền thống kiểm toán hàng"
+      },
+      "orientation": {
+        "title": "Định hướng",
+        "description": "Phát triển hệ thống, nâng cao chất lượng dịch vụ để có thể cạnh tranh trên thị trường toàn lãnh thổ"
+      }
+    },
+    "visionCommitment": {
+      "sectionTitle": "TẠI SAO CHỌN LÀ",
+      "mainHeading": "TẦM NHÌN & CAM KẾT",
+      "description": "MEWPAE cam kết mang lại những giá trị bền vững và lâu nghiệm tốt nhất cho khách hàng với tinh thần trách nhiệm cao nhất.",
+      "commitments": {
+        "safety": {
+          "title": "Ân toàn & Hài lòng",
+          "description": "Mỗi sản phẩm được vận hành xây dựng dựa trên cơ sở hài lòng của khách hàng mà mục tiêu"
+        },
+        "creative": {
+          "title": "Sáng tạo & Khác biệt",
+          "description": "Liên tục đổi mới và sáng tạo, mỗi kỳ nghỉ cùng với MEWPAE đều là một trải nghiệm"
+        },
+        "transparent": {
+          "title": "Minh bạch & Tận tâm",
+          "description": "Minh bạch trong từng khoản lệ phi. Tận tâm trong dịch vụ. Chuyên nghiệp đồng hành cùng"
+        },
+        "modern": {
+          "title": "Hiện đại & Đáng tin",
+          "description": "Mạy dụng phục vụ, mỗi giải pháp cho vấn đề của khách hàng. Hiện đại và đáng tin cậy trong"
+        }
+      }
+    }
+  },
+  "header": {
+    "thankYou": "Cám ơn bạn đã tin chọn Mewpae!",
+    "search": "Tìm kiếm",
+    "viewDetails": "Xem chi tiết",
+    "languages": {
+      "vi": "Tiếng Việt",
+      "en": "Tiếng Anh",
+      "zh-CN": "中文(简体)",
+      "zh-TW": "中文(繁體)"
+    },
+    "nav": {
+      "home": "Trang chủ",
+      "about": "Giới thiệu",
+      "countries": "Quốc gia",
+      "services": "Dịch vụ",
+      "handbook": "Cẩm nang",
+      "video": "Video",
+      "contact": "Liên hệ",
+      "tours": "Tours",
+      "visa": "Visa",
+      "flights": "Vé máy bay",
+      "booking": "Đặt tour",
+      "language": "Ngôn ngữ",
+      "followUs": "Theo dõi chúng tôi"
+    },
+    "countries": {
+      "vietnam": "Việt Nam",
+      "thailand": "Thái Lan",
+      "singapore": "Singapore",
+      "malaysia": "Malaysia"
+    },
+    "services": {
+      "tours": "Tour du lịch",
+      "flights": "Vé máy bay",
+      "hotels": "Khách sạn",
+      "visa": "Visa"
+    },
+    "handbook": {
+      "travelExperience": "Kinh nghiệm du lịch",
+      "food": "Ẩm thực",
+      "culture": "Văn hóa"
+    },
+    "video": {
+      "travelVideos": "Video du lịch",
+      "guides": "Hướng dẫn"
+    }
+  },
+  "about": {
+    "title": "Về chúng tôi",
+    "description": "Mewpae - Đối tác du lịch đáng tin cậy của bạn",
+    "content": "Chúng tôi là công ty du lịch hàng đầu với nhiều năm kinh nghiệm trong việc tổ chức các tour du lịch chất lượng cao.",
+    "whoWeAre": {
+      "title": "CHÚNG TÔI LÀ AI?",
+      "description": {
+        "part1": "Công ty Du lịch",
+        "part2": "MEWPAE",
+        "part3": "được thành lập vào ngày",
+        "part4": "15/05/2015",
+        "part5": ", với trụ sở chính tọa lạc tại trung tâm thành phố Hà Nội. Chúng tôi mang trong mình sứ mệnh kết nối con người với những vùng đất mới, văn hóa mới thông qua các dịch vụ du lịch chất lượng cao. Với định hướng phát triển bền vững, MEWPAE không ngừng đổi mới để trở thành đơn vị lữ hành hàng đầu, mang đến sự hài lòng tuyệt đối cho mỗi khách hàng."
+      }
+    },
+    "features": {
+      "dedicatedService": {
+        "title": "Dịch vụ tận tâm",
+        "description": "Đội ngũ chuyên viên tư vấn nhiệt tình, am hiểu sâu sắc về du lịch.",
+        "imageAlt": "Chuyên viên tư vấn du lịch thân thiện đang giúp đỡ khách hàng"
+      },
+      "globalConnection": {
+        "title": "Kết nối toàn cầu",
+        "description": "Hệ thống đối tác rộng khắp trong và ngoài nước, đảm bảo trải nghiệm liền mạch.",
+        "imageAlt": "Bản đồ toàn cầu với các đường bay kết nối"
+      }
+    },
+    "services": {
+      "title": "CÁC DỊCH VỤ CUNG CẤP",
+      "description": "Hệ sinh thái dịch vụ du lịch toàn diện của MEWPAE.",
+      "items": {
+        "visa": {
+          "title": "Dịch vụ Visa",
+          "description": "Hỗ trợ tư vấn và xử lý hồ sơ Visa nhanh chóng, chuyên nghiệp, bao đậu với các thị trường khó tính như Âu, Mỹ, Úc."
+        },
+        "hotel": {
+          "title": "Khách sạn",
+          "description": "Hệ thống đặt phòng toàn cầu với hàng ngàn lựa chọn từ bình dân đến cao cấp, cam kết giá tốt nhất thị trường."
+        },
+        "car": {
+          "title": "Xe du lịch",
+          "description": "Cho thuê xe du lịch đời mới từ 4 - 45 chỗ, phục vụ đưa đón sân bay, tham quan, công tác với tài xế chuyên nghiệp."
+        },
+        "flight": {
+          "title": "Vé máy bay",
+          "description": "Đại lý vé máy bay cấp 1 của các hãng hàng không trong nước và quốc tế, hỗ trợ săn vé rẻ và xử lý phát sinh 24/7."
+        },
+        "tour": {
+          "title": "Tour du lịch Inbound",
+          "description": "Khám phá vẻ đẹp Việt Nam qua các hành trình Tour miền Trung, miền Bắc, miền Nam và các tour thiết kế riêng theo yêu cầu."
+        }
+      }
+    },
+    "visionCommitment": {
+      "title": "TẦM NHÌN & CAM KẾT",
+      "description": "Giá trị cốt lõi làm nên thương hiệu MEWPAE.",
+      "items": {
+        "vision": {
+          "title": "Mục tiêu & Tầm nhìn",
+          "description": "Trở thành một trong những thương hiệu lữ hành hàng đầu, là lựa chọn số 1 của khách hàng về chất lượng và sự tin cậy."
+        },
+        "commitment": {
+          "title": "Cam kết khách hàng",
+          "description": "Chúng tôi cam kết mang đến dịch vụ chuẩn mực, minh bạch về thông tin và luôn sẵn sàng hỗ trợ khách hàng mọi lúc, mọi nơi."
+        },
+        "motto": {
+          "title": "Phương châm",
+          "description": "\"Đồng hành cùng trải nghiệm – Nâng tầm hành trình của bạn\". Mỗi chuyến đi là một kỷ niệm vô giá mà chúng tôi trân trọng."
+        }
+      }
+    },
+    "team": {
+      "title": "Gặp gỡ đội ngũ",
+      "description": "Những con người nhiệt huyết đứng sau sự thành công của MEWPAE.",
+      "members": {
+        "ceo": {
+          "name": "Nguyễn Văn A",
+          "position": "CEO & Founder",
+          "imageAlt": "Chân dung CEO Nguyễn Văn A trong bộ vest công sở"
+        },
+        "operations": {
+          "name": "Trần Thị B",
+          "position": "Giám đốc Vận hành",
+          "imageAlt": "Chân dung Giám đốc Vận hành Trần Thị B"
+        },
+        "product": {
+          "name": "Lê Văn C",
+          "position": "Trưởng phòng Sản phẩm",
+          "imageAlt": "Chân dung Trưởng phòng Sản phẩm Lê Văn C"
+        },
+        "support": {
+          "name": "Phạm Thị D",
+          "position": "Trưởng phòng CSKH",
+          "imageAlt": "Chân dung Trưởng phòng CSKH Phạm Thị D"
+        }
+      }
+    },
+    "cta": {
+      "title": "Sẵn sàng cho chuyến đi tiếp theo?",
+      "description": "Hãy để MEWPAE đồng hành cùng bạn khám phá những vùng đất mới lạ và hấp dẫn.",
+      "contactButton": "Liên hệ ngay",
+      "toursButton": "Xem tour hot"
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "description": "Liên hệ với chúng tôi",
+    "infomation": "Thông Tin Liên Hệ",
+    "titleInfomation": "Hãy ghé thăm văn phòng hoặc liên hệ qua các kênh trực tuyến để được tư vấn nhanh nhất.",
+    "connectForme": "Kết Nối Với Chúng tôi",
+    "requestForConsultation": "Gửi yêu cầu tư vấn",
+    "pleaseInputInformation": "Vui lòng điền thông tin bên dưới, nhân viên sẽ liên hệ lại sau ít phút.",
+
+    "form": {
+      "fullName": "Họ và tên",
+      "placeholderfullName": "Nhập họ tên của bạn",
+      "name": "Họ tên",
+      "email": "Email",
+      "placeholderEmail": "Nhập địa chỉ email",
+      "phone": "Số điện thoại",
+      "placeholderPhone": "Nhập số điện thoại",
+      "services": "Dịch vụ quan tâm",
+      "Selectservices": "Chọn dịch vụ",
+      "message": "Tin nhắn",
+      "placeholderMessage": "Hãy cho chúng tôi biết chi tiết yêu cầu của bạn...",
+      "submit": "Gửi"
+    },
+    "info": {
+      "address": "Địa chỉ văn phòng",
+      "phone": "Hotline hỗ trợ",
+      "email": "Email liên hệ"
+    }
+  },
+  "services": {
+    "title": "Dịch vụ",
+    "description": "Các dịch vụ du lịch của chúng tôi"
+  },
+  "footer": {
+    "description": "Có nhiều biến thể của các đoạn văn Lorem Ipsum có sẵn, nhưng phần lớn đã bị thay đổi dưới một số hình thức.",
+    "copyright": "Mewpae. All right reserved.",
+    "company": {
+      "title": "Công ty",
+      "aboutUs": "Về chúng tôi",
+      "career": "Nghề nghiệp",
+      "blog": "Blog",
+      "partner": "Đối tác",
+      "contact": "Liên hệ"
+    },
+    "services": {
+      "title": "Dịch vụ",
+      "tourBooking": "Đặt tour",
+      "visaOnline": "Visa trực tuyến",
+      "travelGuide": "Hướng dẫn du lịch",
+      "carService": "Dịch vụ xe",
+      "simCard": "Sim và thẻ"
+    },
+    "help": {
+      "title": "Cần giúp đỡ?",
+      "faqs": "Câu hỏi thường gặp",
+      "customerCare": "Chăm sóc khách hàng",
+      "safetyTrip": "An toàn chuyến đi",
+      "privacyPolicy": "Chính sách bảo mật",
+      "termsOfUse": "Điều khoản sử dụng"
+    },
+    "connect": {
+      "title": "Kết nối"
+    }
+  },
+  "visa": {
+    "hero": {
+      "title": "Dịch Vụ Làm Visa Nhanh Chóng & Uy Tín",
+      "subtitle": "Hỗ trợ làm visa du lịch, công tác cho hơn 50 quốc gia trên thế giới với thủ tục đơn giản, tỷ lệ đỗ cao",
+      "cta": "Đăng ký ngay"
+    },
+    "whyUs": {
+      "title": "Tại Sao Chọn Chúng Tôi?",
+      "fast": {
+        "title": "Xử Lý Nhanh",
+        "description": "Cam kết xử lý hồ sơ trong 3-5 ngày làm việc"
+      },
+      "secure": {
+        "title": "An Toàn Bảo Mật",
+        "description": "Thông tin được bảo mật tuyệt đối theo chuẩn quốc tế"
+      },
+      "support": {
+        "title": "Hỗ Trợ 24/7",
+        "description": "Đội ngũ tư vấn chuyên nghiệp luôn sẵn sàng hỗ trợ"
+      }
+    },
+    "types": {
+      "title": "Các Loại Visa",
+      "duration": "Thời hạn",
+      "processing": "Thời gian xử lý",
+      "apply": "Đăng ký ngay",
+      "tourist": {
+        "title": "Visa Du Lịch",
+        "duration": "30-90 ngày",
+        "price": "Từ 1.500.000đ",
+        "processing": "3-5 ngày",
+        "features": ["Thích hợp cho du lịch, thăm thân", "Thủ tục đơn giản", "Tỷ lệ đỗ cao 98%"]
+      },
+      "business": {
+        "title": "Visa Công Tác",
+        "duration": "30-180 ngày",
+        "price": "Từ 2.500.000đ",
+        "processing": "5-7 ngày",
+        "features": ["Dành cho công tác, hội nghị", "Có thể gia hạn", "Hỗ trợ thư mời"]
+      },
+      "transit": {
+        "title": "Visa Quá Cảnh",
+        "duration": "3-7 ngày",
+        "price": "Từ 800.000đ",
+        "processing": "2-3 ngày",
+        "features": ["Dành cho quá cảnh", "Thủ tục nhanh gọn", "Giá cả hợp lý"]
+      }
+    },
+    "destinations": {
+      "title": "Điểm Đến Phổ Biến",
+      "vietnam": "Việt Nam",
+      "thailand": "Thái Lan",
+      "japan": "Nhật Bản",
+      "korea": "Hàn Quốc",
+      "singapore": "Singapore",
+      "malaysia": "Malaysia"
+    },
+    "documents": {
+      "title": "Hồ Sơ Cần Thiết",
+      "passport": "Passport còn hạn tối thiểu 6 tháng",
+      "photo": "02 ảnh 4x6 cm (nền trắng, chụp trong 6 tháng)",
+      "form": "Form đơn xin visa đã điền đầy đủ thông tin",
+      "itinerary": "Lịch trình du lịch chi tiết",
+      "insurance": "Bảo hiểm du lịch (nếu yêu cầu)",
+      "proof": "Giấy tờ chứng minh tài chính"
+    },
+    "cta": {
+      "title": "Sẵn Sàng Bắt Đầu Chuyến Đi?",
+      "description": "Liên hệ với chúng tôi ngay hôm nay để được tư vấn miễn phí về dịch vụ làm visa",
+      "button": "Đăng ký làm visa",
+      "contact": "Liên hệ tư vấn"
+    },
+    "pageVisa": {
+      "hero": {
+        "badge": "DỊCH VỤ VISA CHUYÊN NGHIỆP",
+        "title": "Dịch vụ Visa Trọn Gói Nhanh Chóng & Uy Tín",
+        "description": "Tỷ lệ đậu cao lên đến 99%. Hỗ trợ hồ sơ khó, chứng minh tài chính. Cam kết đúng hạn, giải pháp visa toàn diện cho chuyến đi của bạn.",
+        "consultButton": "Tư vấn miễn phí",
+        "viewPriceButton": "Xem bảng giá"
+      },
+      "whyChooseUs": {
+        "title": "Tại sao chọn dịch vụ Visa của chúng tôi?",
+        "description": "Với hơn 10 năm kinh nghiệm trong lĩnh vực dịch vụ du lịch và lãnh sự hành, chúng tôi hiểu rõ những khó khăn của khách hàng khi xin thị thực. Chúng tôi cung cấp giải pháp tối ưu nhất để tiết kiệm thời gian và chi phí cho bạn.",
+        "benefits": {
+          "fastProcess": "Xử lý hồ sơ nhanh trong 24h",
+          "refund": "Hoàn phí 100% nếu trượt visa (theo điều kiện)",
+          "homeDelivery": "Giao nhận hồ sơ tận nhà"
+        },
+        "learnMore": "Xem thêm về chúng tôi"
+      },
+      "features": {
+        "successRate": {
+          "title": "Tỷ lệ đậu 99%",
+          "description": "Kinh nghiệm xử lý hồ sơ chuyên sâu tỷ lệ thành công cao nhất ngành"
+        },
+        "support247": {
+          "title": "Hỗ trợ 24/7",
+          "description": "Luôn luôn sẵn sàng giải đáp thắc mắc cho bạn khi cần hỗ trợ"
+        },
+        "security": {
+          "title": "Bảo mật thông tin",
+          "description": "Cam kết bảo mật tuyệt đối thông tin khách hàng"
+        },
+        "transparent": {
+          "title": "Chi phí minh bạch",
+          "description": "Không phát sinh chi phí ẩn trong quá trình xử lý"
+        }
+      },
+      "popularVisas": {
+        "title": "Các Loại Visa Phổ Biến",
+        "description": "Chúng tôi hỗ trợ xin visa đi hơn 50 quốc gia và vùng lãnh thổ trên thế giới",
+        "viewAllCountries": "Xem tất cả các nước",
+        "details": "Chi tiết"
+      },
+      "visaCards": {
+        "vietnam": {
+          "title": "Visa Việt Nam",
+          "description": "Dành cho người nước ngoài, đơn giản, thẩm tra nhanh, thủ tục đơn giản",
+          "badge": "Dễ đậu"
+        },
+        "china": {
+          "title": "Visa Trung Quốc",
+          "description": "Hỗ trợ xin visa du lịch (L), thương mại (M) và thủ tục đơn giản",
+          "badge": "Phổ biến"
+        },
+        "korea": {
+          "title": "Visa Hàn Quốc",
+          "description": "Visa 5 năm, 10 năm đa dạng hình thức, yêu cầu thủ tục tối thiểu",
+          "badge": "Hot"
+        },
+        "japan": {
+          "title": "Visa Nhật Bản",
+          "description": "Hỗ trợ E-visa nhanh nhất, thủ tục đơn giản không cần nộp hộ chiếu",
+          "badge": "E-Visa"
+        }
+      }
+    }
+  },
+  "scrollToTop": {
+    "button": "Lên đầu trang"
+  },
+  "floatingContact": {
+    "title": "Liên hệ với chúng tôi",
+    "phone": "Điện thoại",
+    "email": "Email",
+    "zalo": "Zalo",
+    "zaloText": "Chat với chúng tôi"
+  },
+  "tourDetail": {
+    "notFound": {
+      "title": "Không tìm thấy tour",
+      "description": "Tour bạn đang tìm kiếm không tồn tại.",
+      "backHome": "Về trang chủ"
+    },
+    "sections": {
+      "description": "Mô tả",
+      "highlights": "Điểm nổi bật",
+      "itinerary": "Lịch trình",
+      "gallery": "Thư viện ảnh",
+      "included": "Bao gồm",
+      "excluded": "Không bao gồm",
+      "relatedTours": "Tour liên quan"
+    },
+    "itinerary": {
+      "day": "Ngày"
+    },
+    "booking": {
+      "title": "Đặt tour này",
+      "price": "Giá",
+      "duration": "Thời gian",
+      "groupSize": "Số lượng người",
+      "button": "Đặt ngay"
+    }
+  }
+}

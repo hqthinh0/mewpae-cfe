@@ -1,0 +1,28 @@
+.image {
+  object-fit: cover;
+  border-radius: var(--mantine-radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  &:hover {
+    filter: brightness(0.8);
+  }
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  inset: 0;
+  color: transparent;
+}
+
+.imageWrapper {
+  height: 100%;
+  position: relative;
+}
+
+.simpleGrid {
+  height: 100%;
+  @media (max-width: 48em) {
+    & div:nth-of-type(4) {
+      display: none;
+    }
+  }
+}

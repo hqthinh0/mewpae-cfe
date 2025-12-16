@@ -1,0 +1,362 @@
+{
+  "footer": {
+    "company": {
+      "aboutUs": "关于我们",
+      "blog": "博客",
+      "career": "职业",
+      "contact": "联系我们",
+      "partner": "合作伙伴",
+      "title": "公司"
+    },
+    "connect": {
+      "title": "连接"
+    },
+    "copyright": "Mewpae. 保留所有权利。",
+    "description": "有许多变体的Lorem Ipsum段落可用，但大多数已经以某种形式改变。",
+    "help": {
+      "customerCare": "客户服务",
+      "faqs": "常见问题",
+      "privacyPolicy": "隐私政策",
+      "safetyTrip": "安全出行",
+      "termsOfUse": "使用条款",
+      "title": "需要帮助？"
+    },
+    "services": {
+      "carService": "汽车服务",
+      "simCard": "SIM卡",
+      "title": "服务",
+      "tourBooking": "预订旅游",
+      "travelGuide": "旅游指南",
+      "visaOnline": "在线签证"
+    }
+  },
+  "home": {
+    "aboutUs": {
+      "description": "MEWPAE自豪地成为旅游业的先驱。我们不仅提供服务，还创造难忘的体验，连接人与自然和文化。",
+      "mainHeading": "MEWPAE\n创造旅程",
+      "objective": {
+        "description": "通过程序化方法最大限度地降低95%的风险。与传统审计赞助密切相关",
+        "title": "目标"
+      },
+      "orientation": {
+        "description": "发展系统，提升服务质量，以便能够在整个市场中竞争",
+        "title": "方向"
+      },
+      "sectionTitle": "关于我们"
+    },
+    "banner": {
+      "slide1": {
+        "cta": "预订行程",
+        "description": "体验令人难忘的旅程，欣赏壮丽的景观和丰富的文化遗产",
+        "subtitle": "探索越南",
+        "title": "探索东南亚之美"
+      },
+      "slide2": {
+        "cta": "探索旅游",
+        "description": "专业服务、最优价格，为每位旅行者带来难忘的体验",
+        "subtitle": "与我们一起旅行",
+        "title": "您的梦想假期在等待"
+      },
+      "slide3": {
+        "cta": "立即申请",
+        "description": "在我们专业的支持和指导下快速获得签证批准",
+        "subtitle": "签证服务",
+        "title": "快速便捷的签证办理"
+      }
+    },
+    "tourSections": {
+      "featuredTours": "精选行程",
+      "northernTours": "北部行程",
+      "centralTours": "中部行程",
+      "southernTours": "南部行程"
+    },
+    "features": {
+      "coralReefs": {
+        "description": "丰富的珊瑚生态系统，拥有许多独特的海洋生物。",
+        "title": "令人惊叹的珊瑚礁"
+      },
+      "hiddenBeaches": {
+        "description": "探索原始、僻静和宁静的海滩。",
+        "title": "隐秘的海滩"
+      },
+      "localCuisine": {
+        "description": "享受新鲜海鲜和当地特色菜肴。",
+        "title": "新鲜的当地美食"
+      },
+      "naturalBeauty": {
+        "description": "原始的自然景观，未受人类过多影响。",
+        "title": "原始自然美景"
+      }
+    },
+    "visionCommitment": {
+      "commitments": {
+        "creative": {
+          "description": "不断创新和创造，与MEWPAE的每个假期都是独特的体验",
+          "title": "创新与不同"
+        },
+        "modern": {
+          "description": "应用服务，为客户问题提供每个解决方案。运营现代可靠",
+          "title": "现代与可靠"
+        },
+        "safety": {
+          "description": "每个产品的运营和建设都以客户满意度为目标",
+          "title": "安全与满意"
+        },
+        "transparent": {
+          "description": "每项费用透明。服务专注。全程专业陪伴",
+          "title": "透明与专注"
+        }
+      },
+      "description": "MEWPAE致力于为客户提供可持续的价值和最佳体验，承担最高责任。",
+      "mainHeading": "愿景与承诺",
+      "sectionTitle": "为什么选择我们"
+    }
+  },
+  "header": {
+    "thankYou": "感谢您信任 Mewpae！",
+    "search": "搜索",
+    "viewDetails": "查看行程",
+    "languages": {
+      "vi": "越南语",
+      "en": "英语",
+      "zh-CN": "中文(简体)",
+      "zh-TW": "中文(繁體)"
+    },
+    "nav": {
+      "home": "首页",
+      "about": "关于我们",
+      "countries": "国家",
+      "services": "服务",
+      "handbook": "手册",
+      "video": "视频",
+      "contact": "联系我们",
+      "tours": "旅游",
+      "visa": "签证",
+      "flights": "机票",
+      "booking": "预订旅游",
+      "language": "语言",
+      "followUs": "关注我们"
+    },
+    "countries": {
+      "vietnam": "越南",
+      "thailand": "泰国",
+      "singapore": "新加坡",
+      "malaysia": "马来西亚"
+    },
+    "services": {
+      "tours": "旅游团",
+      "flights": "机票",
+      "hotels": "酒店",
+      "visa": "签证"
+    },
+    "handbook": {
+      "travelExperience": "旅行经验",
+      "food": "美食",
+      "culture": "文化"
+    },
+    "video": {
+      "travelVideos": "旅行视频",
+      "guides": "指南"
+    }
+  },
+  "about": {
+    "title": "关于我们",
+    "description": "Mewpae - 您值得信赖的旅行伙伴",
+    "content": "我们是一家领先的旅游公司，在组织高质量旅游方面拥有多年经验。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "description": "与我们取得联系",
+    "form": {
+      "name": "姓名",
+      "email": "邮箱",
+      "phone": "电话",
+      "message": "留言",
+      "submit": "提交"
+    },
+    "whyTravel": {
+      "description1": "永嘿是越南最美丽的海域之一，拥有原始的自然景观、清澈的海水和丰富的海洋生态系统。这是热爱探索自然的人们的理想目的地。",
+      "description2": "凭借僻静的海滩、多样的珊瑚礁和传统渔村，永嘿带来独特而与众不同的旅游体验。",
+      "mainHeading": "一个隐藏的天堂，拥有碧绿的海湾、珊瑚礁和宁静的村庄。",
+      "sectionTitle": "为什么去永嘿"
+    }
+  },
+  "services": {
+    "description": "我们的旅游服务",
+    "title": "服务"
+  },
+  "visa": {
+    "cta": {
+      "button": "申请签证",
+      "contact": "咨询联系",
+      "description": "立即联系我们，获取免费签证服务咨询",
+      "title": "准备开始您的旅程了吗？"
+    },
+    "destinations": {
+      "japan": "日本",
+      "korea": "韩国",
+      "malaysia": "马来西亚",
+      "singapore": "新加坡",
+      "thailand": "泰国",
+      "title": "热门目的地",
+      "vietnam": "越南"
+    },
+    "documents": {
+      "form": "填写完整的签证申请表",
+      "insurance": "旅行保险（如需要）",
+      "itinerary": "详细的旅行行程",
+      "passport": "护照有效期至少6个月",
+      "photo": "02张4x6厘米照片（白底，6个月内拍摄）",
+      "proof": "财务能力证明",
+      "title": "所需文件"
+    },
+    "hero": {
+      "cta": "立即申请",
+      "subtitle": "支持全球50多个国家的旅游和商务签证，手续简单，通过率高",
+      "title": "快速可靠的签证服务"
+    },
+    "types": {
+      "apply": "立即申请",
+      "business": {
+        "duration": "30-180天",
+        "features": ["用于商务出差、会议", "可以延期", "提供邀请函支持"],
+        "price": "从750元起",
+        "processing": "5-7天",
+        "title": "商务签证"
+      },
+      "duration": "有效期",
+      "processing": "处理时间",
+      "title": "签证类型",
+      "tourist": {
+        "duration": "30-90天",
+        "features": ["适合旅游、探亲", "手续简单", "通过率98%"],
+        "price": "从450元起",
+        "processing": "3-5天",
+        "title": "旅游签证"
+      },
+      "transit": {
+        "duration": "3-7天",
+        "features": ["用于过境", "手续快捷", "价格合理"],
+        "price": "从240元起",
+        "processing": "2-3天",
+        "title": "过境签证"
+      }
+    },
+    "whyUs": {
+      "fast": {
+        "description": "承诺在3-5个工作日内处理文件",
+        "title": "快速处理"
+      },
+      "secure": {
+        "description": "信息按照国际标准绝对保密",
+        "title": "安全保密"
+      },
+      "support": {
+        "description": "专业咨询团队随时准备支持",
+        "title": "24/7支持"
+      },
+      "title": "为什么选择我们？"
+    },
+    "pageVisa": {
+      "hero": {
+        "badge": "专业签证服务",
+        "title": "全面、快速、可靠的签证服务",
+        "description": "通过率高达99%。支持困难申请、财务证明。准时保证，为您的旅行提供全面的签证解决方案。",
+        "consultButton": "免费咨询",
+        "viewPriceButton": "查看价格"
+      },
+      "whyChooseUs": {
+        "title": "为什么选择我们的签证服务？",
+        "description": "凭借在旅游和领事服务领域超过10年的经验，我们了解客户在申请签证时遇到的困难。我们提供最优化的解决方案，为您节省时间和费用。",
+        "benefits": {
+          "fastProcess": "24小时内快速处理申请",
+          "refund": "拒签100%退款（需符合条件）",
+          "homeDelivery": "上门取送文件"
+        },
+        "learnMore": "了解更多关于我们"
+      },
+      "features": {
+        "successRate": {
+          "title": "99%通过率",
+          "description": "深入的申请处理经验，行业内最高的成功率"
+        },
+        "support247": {
+          "title": "24/7支持",
+          "description": "随时准备解答您的疑问，提供所需帮助"
+        },
+        "security": {
+          "title": "信息安全",
+          "description": "承诺绝对保密客户信息"
+        },
+        "transparent": {
+          "title": "费用透明",
+          "description": "处理过程中不产生隐藏费用"
+        }
+      },
+      "popularVisas": {
+        "title": "热门签证类型",
+        "description": "我们支持全球50多个国家和地区的签证申请",
+        "viewAllCountries": "查看所有国家",
+        "details": "详情"
+      },
+      "visaCards": {
+        "vietnam": {
+          "title": "越南签证",
+          "description": "面向外国人，简单快速审核，手续简便",
+          "badge": "易通过"
+        },
+        "china": {
+          "title": "中国签证",
+          "description": "支持旅游（L）、商务（M）签证，手续简单",
+          "badge": "热门"
+        },
+        "korea": {
+          "title": "韩国签证",
+          "description": "5年、10年多种形式签证，文件要求最少",
+          "badge": "热门"
+        },
+        "japan": {
+          "title": "日本签证",
+          "description": "最快速的电子签证支持，无需提交护照的简单手续",
+          "badge": "电子签"
+        }
+      }
+    }
+  },
+  "scrollToTop": {
+    "button": "返回顶部"
+  },
+  "floatingContact": {
+    "title": "联系我们",
+    "phone": "电话",
+    "email": "邮箱",
+    "zalo": "Zalo",
+    "zaloText": "与我们聊天"
+  },
+  "tourDetail": {
+    "notFound": {
+      "title": "未找到行程",
+      "description": "您查找的行程不存在。",
+      "backHome": "返回首页"
+    },
+    "sections": {
+      "description": "描述",
+      "highlights": "亮点",
+      "itinerary": "行程安排",
+      "gallery": "图片库",
+      "included": "包含项目",
+      "excluded": "不包含项目",
+      "relatedTours": "相关行程"
+    },
+    "itinerary": {
+      "day": "第"
+    },
+    "booking": {
+      "title": "预订此行程",
+      "price": "价格",
+      "duration": "时长",
+      "groupSize": "团队规模",
+      "button": "立即预订"
+    }
+  }
+}

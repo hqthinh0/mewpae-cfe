@@ -1,0 +1,362 @@
+{
+  "footer": {
+    "company": {
+      "aboutUs": "關於我們",
+      "blog": "部落格",
+      "career": "職業",
+      "contact": "聯絡我們",
+      "partner": "合作夥伴",
+      "title": "公司"
+    },
+    "connect": {
+      "title": "連接"
+    },
+    "copyright": "Mewpae. 保留所有權利。",
+    "description": "有許多變體的Lorem Ipsum段落可用，但大多數已經以某種形式改變。",
+    "help": {
+      "customerCare": "客戶服務",
+      "faqs": "常見問題",
+      "privacyPolicy": "隱私政策",
+      "safetyTrip": "安全出行",
+      "termsOfUse": "使用條款",
+      "title": "需要幫助？"
+    },
+    "services": {
+      "carService": "汽車服務",
+      "simCard": "SIM卡",
+      "title": "服務",
+      "tourBooking": "預訂旅遊",
+      "travelGuide": "旅遊指南",
+      "visaOnline": "線上簽證"
+    }
+  },
+  "home": {
+    "aboutUs": {
+      "description": "MEWPAE自豪地成為旅遊業的先驅。我們不僅提供服務，還創造難忘的體驗，連接人與自然和文化。",
+      "mainHeading": "MEWPAE\n創造旅程",
+      "objective": {
+        "description": "通過程序化方法最大限度地降低95%的風險。與傳統審計贊助密切相關",
+        "title": "目標"
+      },
+      "orientation": {
+        "description": "發展系統，提升服務質量，以便能夠在整個市場中競爭",
+        "title": "方向"
+      },
+      "sectionTitle": "關於我們"
+    },
+    "banner": {
+      "slide1": {
+        "cta": "預訂行程",
+        "description": "體驗令人難忘的旅程，欣賞壯麗的景觀和豐富的文化遺產",
+        "subtitle": "探索越南",
+        "title": "探索東南亞之美"
+      },
+      "slide2": {
+        "cta": "探索旅遊",
+        "description": "專業服務、最優價格，為每位旅行者帶來難忘的體驗",
+        "subtitle": "與我們一起旅行",
+        "title": "您的夢想假期在等待"
+      },
+      "slide3": {
+        "cta": "立即申請",
+        "description": "在我們專業的支援和指導下快速獲得簽證批准",
+        "subtitle": "簽證服務",
+        "title": "快速便捷的簽證辦理"
+      }
+    },
+    "tourSections": {
+      "featuredTours": "精選行程",
+      "northernTours": "北部行程",
+      "centralTours": "中部行程",
+      "southernTours": "南部行程"
+    },
+    "features": {
+      "coralReefs": {
+        "description": "豐富的珊瑚生態系統，擁有許多獨特的海洋生物。",
+        "title": "令人驚嘆的珊瑚礁"
+      },
+      "hiddenBeaches": {
+        "description": "探索原始、僻靜和寧靜的海灘。",
+        "title": "隱秘的海灘"
+      },
+      "localCuisine": {
+        "description": "享受新鮮海鮮和當地特色菜餚。",
+        "title": "新鮮的當地美食"
+      },
+      "naturalBeauty": {
+        "description": "原始的自然景觀，未受人類過多影響。",
+        "title": "原始自然美景"
+      }
+    },
+    "visionCommitment": {
+      "commitments": {
+        "creative": {
+          "description": "不斷創新和創造，與MEWPAE的每個假期都是獨特的體驗",
+          "title": "創新與不同"
+        },
+        "modern": {
+          "description": "應用服務，為客戶問題提供每個解決方案。運營現代可靠",
+          "title": "現代與可靠"
+        },
+        "safety": {
+          "description": "每個產品的運營和建設都以客戶滿意度為目標",
+          "title": "安全與滿意"
+        },
+        "transparent": {
+          "description": "每項費用透明。服務專注。全程專業陪伴",
+          "title": "透明與專注"
+        }
+      },
+      "description": "MEWPAE致力於為客戶提供可持續的價值和最佳體驗，承擔最高責任。",
+      "mainHeading": "願景與承諾",
+      "sectionTitle": "為什麼選擇我們"
+    }
+  },
+  "header": {
+    "thankYou": "感謝您信任 Mewpae！",
+    "search": "搜尋",
+    "viewDetails": "查看行程",
+    "languages": {
+      "vi": "越南語",
+      "en": "英語",
+      "zh-CN": "中文(簡體)",
+      "zh-TW": "中文(繁體)"
+    },
+    "nav": {
+      "home": "首頁",
+      "about": "關於我們",
+      "countries": "國家",
+      "services": "服務",
+      "handbook": "手冊",
+      "video": "影片",
+      "contact": "聯絡我們",
+      "tours": "旅遊",
+      "visa": "簽證",
+      "flights": "機票",
+      "booking": "預訂旅遊",
+      "language": "語言",
+      "followUs": "關注我們"
+    },
+    "countries": {
+      "vietnam": "越南",
+      "thailand": "泰國",
+      "singapore": "新加坡",
+      "malaysia": "馬來西亞"
+    },
+    "services": {
+      "tours": "旅遊團",
+      "flights": "機票",
+      "hotels": "酒店",
+      "visa": "簽證"
+    },
+    "handbook": {
+      "travelExperience": "旅行經驗",
+      "food": "美食",
+      "culture": "文化"
+    },
+    "video": {
+      "travelVideos": "旅行影片",
+      "guides": "指南"
+    }
+  },
+  "about": {
+    "title": "關於我們",
+    "description": "Mewpae - 您值得信賴的旅行夥伴",
+    "content": "我們是一家領先的旅遊公司，在組織高品質旅遊方面擁有多年經驗。"
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "description": "與我們取得聯繫",
+    "form": {
+      "name": "姓名",
+      "email": "郵箱",
+      "phone": "電話",
+      "message": "留言",
+      "submit": "提交"
+    },
+    "whyTravel": {
+      "description1": "永嘿是越南最美麗的海域之一，擁有原始的自然景觀、清澈的海水和豐富的海洋生態系統。這是熱愛探索自然的人們的理想目的地。",
+      "description2": "憑藉僻靜的海灘、多樣的珊瑚礁和傳統漁村，永嘿帶來獨特而與眾不同的旅遊體驗。",
+      "mainHeading": "一個隱藏的天堂，擁有碧綠的海灣、珊瑚礁和寧靜的村莊。",
+      "sectionTitle": "為什麼去永嘿"
+    }
+  },
+  "services": {
+    "description": "我們的旅遊服務",
+    "title": "服務"
+  },
+  "visa": {
+    "cta": {
+      "button": "申請簽證",
+      "contact": "諮詢聯絡",
+      "description": "立即聯絡我們，獲取免費簽證服務諮詢",
+      "title": "準備開始您的旅程了嗎？"
+    },
+    "destinations": {
+      "japan": "日本",
+      "korea": "韓國",
+      "malaysia": "馬來西亞",
+      "singapore": "新加坡",
+      "thailand": "泰國",
+      "title": "熱門目的地",
+      "vietnam": "越南"
+    },
+    "documents": {
+      "form": "填寫完整的簽證申請表",
+      "insurance": "旅行保險（如需要）",
+      "itinerary": "詳細的旅行行程",
+      "passport": "護照有效期至少6個月",
+      "photo": "02張4x6公分照片（白底，6個月內拍攝）",
+      "proof": "財務能力證明",
+      "title": "所需文件"
+    },
+    "hero": {
+      "cta": "立即申請",
+      "subtitle": "支援全球50多個國家的旅遊和商務簽證，手續簡單，通過率高",
+      "title": "快速可靠的簽證服務"
+    },
+    "types": {
+      "apply": "立即申請",
+      "business": {
+        "duration": "30-180天",
+        "features": ["用於商務出差、會議", "可以延期", "提供邀請函支援"],
+        "price": "從750元起",
+        "processing": "5-7天",
+        "title": "商務簽證"
+      },
+      "duration": "有效期",
+      "processing": "處理時間",
+      "title": "簽證類型",
+      "tourist": {
+        "duration": "30-90天",
+        "features": ["適合旅遊、探親", "手續簡單", "通過率98%"],
+        "price": "從450元起",
+        "processing": "3-5天",
+        "title": "旅遊簽證"
+      },
+      "transit": {
+        "duration": "3-7天",
+        "features": ["用於過境", "手續快捷", "價格合理"],
+        "price": "從240元起",
+        "processing": "2-3天",
+        "title": "過境簽證"
+      }
+    },
+    "whyUs": {
+      "fast": {
+        "description": "承諾在3-5個工作日內處理文件",
+        "title": "快速處理"
+      },
+      "secure": {
+        "description": "資訊按照國際標準絕對保密",
+        "title": "安全保密"
+      },
+      "support": {
+        "description": "專業諮詢團隊隨時準備支援",
+        "title": "24/7支援"
+      },
+      "title": "為什麼選擇我們？"
+    },
+    "pageVisa": {
+      "hero": {
+        "badge": "專業簽證服務",
+        "title": "全面、快速、可靠的簽證服務",
+        "description": "通過率高達99%。支援困難申請、財務證明。準時保證，為您的旅行提供全面的簽證解決方案。",
+        "consultButton": "免費諮詢",
+        "viewPriceButton": "查看價格"
+      },
+      "whyChooseUs": {
+        "title": "為什麼選擇我們的簽證服務？",
+        "description": "憑藉在旅遊和領事服務領域超過10年的經驗，我們了解客戶在申請簽證時遇到的困難。我們提供最優化的解決方案，為您節省時間和費用。",
+        "benefits": {
+          "fastProcess": "24小時內快速處理申請",
+          "refund": "拒簽100%退款（需符合條件）",
+          "homeDelivery": "上門取送文件"
+        },
+        "learnMore": "了解更多關於我們"
+      },
+      "features": {
+        "successRate": {
+          "title": "99%通過率",
+          "description": "深入的申請處理經驗，行業內最高的成功率"
+        },
+        "support247": {
+          "title": "24/7支援",
+          "description": "隨時準備解答您的疑問，提供所需幫助"
+        },
+        "security": {
+          "title": "資訊安全",
+          "description": "承諾絕對保密客戶資訊"
+        },
+        "transparent": {
+          "title": "費用透明",
+          "description": "處理過程中不產生隱藏費用"
+        }
+      },
+      "popularVisas": {
+        "title": "熱門簽證類型",
+        "description": "我們支援全球50多個國家和地區的簽證申請",
+        "viewAllCountries": "查看所有國家",
+        "details": "詳情"
+      },
+      "visaCards": {
+        "vietnam": {
+          "title": "越南簽證",
+          "description": "面向外國人，簡單快速審核，手續簡便",
+          "badge": "易通過"
+        },
+        "china": {
+          "title": "中國簽證",
+          "description": "支援旅遊（L）、商務（M）簽證，手續簡單",
+          "badge": "熱門"
+        },
+        "korea": {
+          "title": "韓國簽證",
+          "description": "5年、10年多種形式簽證，文件要求最少",
+          "badge": "熱門"
+        },
+        "japan": {
+          "title": "日本簽證",
+          "description": "最快速的電子簽證支援，無需提交護照的簡單手續",
+          "badge": "電子簽"
+        }
+      }
+    }
+  },
+  "scrollToTop": {
+    "button": "返回頂部"
+  },
+  "floatingContact": {
+    "title": "聯絡我們",
+    "phone": "電話",
+    "email": "郵箱",
+    "zalo": "Zalo",
+    "zaloText": "與我們聊天"
+  },
+  "tourDetail": {
+    "notFound": {
+      "title": "未找到行程",
+      "description": "您查找的行程不存在。",
+      "backHome": "返回首頁"
+    },
+    "sections": {
+      "description": "描述",
+      "highlights": "亮點",
+      "itinerary": "行程安排",
+      "gallery": "圖片庫",
+      "included": "包含項目",
+      "excluded": "不包含項目",
+      "relatedTours": "相關行程"
+    },
+    "itinerary": {
+      "day": "第"
+    },
+    "booking": {
+      "title": "預訂此行程",
+      "price": "價格",
+      "duration": "時長",
+      "groupSize": "團隊規模",
+      "button": "立即預訂"
+    }
+  }
+}
